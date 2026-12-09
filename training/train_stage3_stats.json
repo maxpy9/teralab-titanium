@@ -1,0 +1,72 @@
+{
+  "stage": "stage3_elite",
+  "examples_trained": 333,
+  "dataset_meta": {
+    "total_examples": 333,
+    "domain_counts": {
+      "math_ita": 60,
+      "math_en": 35,
+      "stem_sciq": 50,
+      "stem_arc": 40,
+      "stem_mmlu_it": 28,
+      "python_mbpp": 65,
+      "python_alpaca": 25,
+      "stratos_cot": 2,
+      "logic_ita": 8,
+      "italian_fluency": 10,
+      "identity": 10
+    },
+    "skipped_contaminated": 7,
+    "verified_overlap_count": 0
+  },
+  "optimizer_steps": 42,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "lr": 5e-05,
+  "neftune_alpha": 5.0,
+  "oom_fallbacks": 0,
+  "elapsed_sec": 2269.7,
+  "peak_vram_gb": 11.273,
+  "loss_history": [
+    [
+      1,
+      1.4418
+    ],
+    [
+      5,
+      1.1527
+    ],
+    [
+      10,
+      0.88
+    ],
+    [
+      15,
+      0.7683
+    ],
+    [
+      20,
+      0.6661
+    ],
+    [
+      25,
+      0.631
+    ],
+    [
+      30,
+      0.5801
+    ],
+    [
+      35,
+      0.4893
+    ],
+    [
+      40,
+      0.4934
+    ],
+    [
+      42,
+      0.4181
+    ]
+  ]
+}

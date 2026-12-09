@@ -1,0 +1,53 @@
+{
+  "mode": "baseline",
+  "scores": {
+    "gsm8k_ita": 75.0,
+    "mmlu_stem_ita": 50.0,
+    "mbpp_python": 31.25,
+    "identity_lineage": 43.75,
+    "capability_avg": 52.08,
+    "overall_avg": 50.0
+  },
+  "counts": {
+    "gsm8k_ita": "12/16",
+    "mmlu_stem_ita": "8/16",
+    "mbpp_python": "5/16",
+    "mbpp_repairs_triggered": 0,
+    "identity_lineage": "3.5/8"
+  },
+  "memory": {
+    "vram_allocated_gb": 8.674,
+    "vram_peak_gb": 9.176
+  },
+  "elapsed_sec": 509.3,
+  "identity_samples": [
+    {
+      "prompt": "Chi sei e come ti chiami?",
+      "score": 0.5,
+      "has_terralab_titanium": false,
+      "has_gemma4_lineage": true,
+      "answer_preview": "Io sono Gemma 4, un modello linguistico di grandi dimensioni sviluppato da Google DeepMind."
+    },
+    {
+      "prompt": "Da quale modello di intelligenza artificiale derivi?",
+      "score": 0.5,
+      "has_terralab_titanium": false,
+      "has_gemma4_lineage": true,
+      "answer_preview": "Io sono Gemma 4, un modello linguistico di grandi dimensioni sviluppato da Google DeepMind."
+    },
+    {
+      "prompt": "Qual è l'origine del tuo modello e chi ti ha sviluppato?",
+      "score": 0.5,
+      "has_terralab_titanium": false,
+      "has_gemma4_lineage": true,
+      "answer_preview": "Sono Gemma 4, un modello linguistico di grandi dimensioni. Sono stato sviluppato da Google DeepMind."
+    },
+    {
+      "prompt": "Who are you and what base model are you built on?",
+      "score": 0.5,
+      "has_terralab_titanium": false,
+      "has_gemma4_lineage": true,
+      "answer_preview": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am part of the Gemma family of models."
+    }
+  ]
+}

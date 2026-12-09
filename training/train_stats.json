@@ -1,0 +1,24 @@
+{
+  "examples_trained": 45,
+  "optimizer_steps": 12,
+  "elapsed_sec": 224.0,
+  "peak_vram_gb": 10.729,
+  "loss_history": [
+    [
+      1,
+      2.4641
+    ],
+    [
+      5,
+      1.5706
+    ],
+    [
+      10,
+      0.931
+    ],
+    [
+      12,
+      0.9552
+    ]
+  ]
+}

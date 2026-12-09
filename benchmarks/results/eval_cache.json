@@ -1,0 +1,443 @@
+{
+  "gsm8k_ita": [
+    {
+      "id": "gsm8k_platinum_0",
+      "question": "Le anatre di Giovanna depongono 16 uova al giorno. Ne mangia tre a colazione ogni mattina e ne usa quattro ogni giorno per preparare dei muffin per i suoi amici. Vende il resto al mercato agricolo quotidianamente a 2 € per ogni uovo fresco di anatra. Quanti euro guadagna ogni giorno al mercato agricolo?",
+      "final_answer": "18"
+    },
+    {
+      "id": "gsm8k_platinum_1",
+      "question": "Una veste richiede 2 rotoli di fibra blu e la metà di tale quantità di fibra bianca. Quanti rotoli richiede in totale?",
+      "final_answer": "3"
+    },
+    {
+      "id": "gsm8k_platinum_10",
+      "question": "Paola è andata in pasticceria e ha comprato vari tipi di dolci. Ha comprato 3 dozzine di ciambelle che costano 68 € alla dozzina, 2 dozzine di mini cupcake che costano 80 € alla dozzina e 6 dozzine di mini cheesecake per 55 € alla dozzina. Qual è stato il costo totale?",
+      "final_answer": "694"
+    },
+    {
+      "id": "gsm8k_platinum_100",
+      "question": "Una stazione di servizio locale vende benzina a $3.00 al gallone. Un'azienda di app offre $.20 di cashback al gallone se fai il pieno in questa stazione. Se qualcuno compra 10 galloni di benzina, quanto costerà la sua benzina, dopo le ricompense del cashback?",
+      "final_answer": "28"
+    },
+    {
+      "id": "gsm8k_platinum_1000",
+      "question": "Se due treni partono da una stazione in direzioni opposte, e un treno viaggia a 60 miglia all'ora mentre l'altro viaggia a metà di quella distanza all'ora, a che distanza si troveranno l'uno dall'altro dopo 3 ore?",
+      "final_answer": "270"
+    },
+    {
+      "id": "gsm8k_platinum_1001",
+      "question": "Marco si offre volontario per aiutare le persone a fare la dichiarazione dei redditi. Può aiutare 2 persone all'ora per 3 ore al giorno. Se prende come giorni di riposo il 20% dei giorni tra il 1° marzo e il 19 aprile, e aiuta le persone in tutti gli altri giorni, quante persone aiuta? (Ricorda che ci sono 31 giorni a marzo.)",
+      "final_answer": "240"
+    },
+    {
+      "id": "gsm8k_platinum_1002",
+      "question": "Maria e Giovanni si sono sposati lo scorso fine settimana. C'erano 20 auto private e 12 autobus parcheggiati fuori dalla chiesa. Dopo la cerimonia, ogni autobus trasportava 35 persone e ogni auto trasportava 3 persone. Quante persone c'erano all'interno della chiesa?",
+      "final_answer": "480"
+    },
+    {
+      "id": "gsm8k_platinum_1003",
+      "question": "Giacomo ha 10 anni in più di sua sorella minore, Marta. Marta, d'altra parte, ha 4 anni in meno del suo fidanzato, Michele. Se Michele ha 24 anni, quanti anni ha Giacomo?",
+      "final_answer": "30"
+    },
+    {
+      "id": "gsm8k_platinum_1004",
+      "question": "Il più grande acquascivolo del Five Flags è lungo 300 piedi, e le persone scendono a 60 piedi/minuto. Il secondo acquascivolo più grande è lungo 240 piedi, ma più ripido, quindi le persone scendono a 80 piedi/minuto. Quanto tempo in più ci vuole per scendere dall'acquascivolo più grande rispetto al secondo più grande?",
+      "final_answer": "2"
+    },
+    {
+      "id": "gsm8k_platinum_1005",
+      "question": "Roberto fa una pausa pranzo di 30 minuti e 2 pause da 15 minuti al giorno in ufficio. Dopo 5 giorni, a quante ore ammontano in totale i suoi pranzi e le sue pause?",
+      "final_answer": "5"
+    },
+    {
+      "id": "gsm8k_platinum_1006",
+      "question": "Ambra, Michele e Antonio hanno corso 52 miglia in totale. Ambra ha corso 8 miglia. Michele ha corso 3.5 volte quello che ha corso Ambra. Quante miglia ha corso Antonio?",
+      "final_answer": "16"
+    },
+    {
+      "id": "gsm8k_platinum_1007",
+      "question": "Silvia ha addebitato 85.00 € di merce sulla sua carta di credito. Alla fine ha restituito un articolo che costava 15.00 €. Dopo aver restituito l'articolo, ha comprato una padella che era in saldo con il 20% di sconto su 20.00 € e un set di asciugamani con il 10% di sconto su 30.00 €. Ha addebitato entrambi questi acquisti sulla sua carta di credito. Qual è il nuovo saldo della sua carta di credito?",
+      "final_answer": "113"
+    },
+    {
+      "id": "gsm8k_platinum_1008",
+      "question": "In una vasca per meduse ci sono numerose meduse. Un quinto delle meduse è grande e un terzo delle meduse grandi cambia colore da verde a blu sotto la luce UV. Le altre meduse sono piccole e restano sempre blu. Quando è stata accesa una luce UV, 6 meduse hanno cambiato colore. Quante meduse ci sono nella vasca?",
+      "final_answer": "90"
+    },
+    {
+      "id": "gsm8k_platinum_1009",
+      "question": "Laura risparmia il 20% di ogni stipendio. Per quanti altri anni deve lavorare Laura se ha in programma di risparmiare per un periodo di pensionamento di 20 anni, di vivere con il 40% del suo attuale stipendio annuale, e il suo stipendio attuale è di 100.000 €?",
+      "final_answer": "40"
+    },
+    {
+      "id": "gsm8k_platinum_101",
+      "question": "Marcello e Beatrice stanno facendo una gara per vedere chi riesce a mangiare più rotoli di frutta, così srotolano tutti quelli che riescono a trovare. Purtroppo, qualcuno commette un errore e la porzione di Beatrice risulta essere larga 2 rotoli e lunga 24 rotoli, mentre quella di Marcello è larga 3 rotoli e lunga 14 rotoli. Se entrambi mangiano tutta la loro parte, quanti rotoli hanno mangiato in media?",
+      "final_answer": "45"
+    },
+    {
+      "id": "gsm8k_platinum_1010",
+      "question": "Martino ha 100 centimetri di nastro che deve tagliare in 4 parti uguali. Ciascuna delle parti tagliate deve essere divisa in 5 parti uguali. Quanto sarà lungo ogni pezzo finale?",
+      "final_answer": "5"
+    }
+  ],
+  "mmlu_stem_ita": [
+    {
+      "id": "abstract_algebra/test/0",
+      "subject": "abstract_algebra",
+      "question": "Trovare il grado per l’estensione del campo dato Q(radq(2), radq(3), radq(18)) su Q.",
+      "option_a": "0",
+      "option_b": "4",
+      "option_c": "2",
+      "option_d": "6",
+      "answer": "B"
+    },
+    {
+      "id": "abstract_algebra/test/1",
+      "subject": "abstract_algebra",
+      "question": "Sia p = (1, 2, 5, 4)(2, 3) in S_5. Trovare l’indice di <p> in S_5.",
+      "option_a": "8",
+      "option_b": "2",
+      "option_c": "24",
+      "option_d": "120",
+      "answer": "C"
+    },
+    {
+      "id": "anatomy/test/0",
+      "subject": "anatomy",
+      "question": "Una lesione che provoca la compressione del nervo facciale a livello del forame stilomastoideo causerà la paralisi ipsilaterale",
+      "option_a": "dei muscoli faciali.",
+      "option_b": "dei muscoli facciali e la perdita del gusto.",
+      "option_c": "dei muscoli facciali, la perdita del gusto e lacrimazione.",
+      "option_d": "dei muscoli facciali, la perdita del gusto, lacrimazione e ridotta salivazione.",
+      "answer": "A"
+    },
+    {
+      "id": "anatomy/test/1",
+      "subject": "anatomy",
+      "question": "Un profilo del “viso concavo” è spesso associato a",
+      "option_a": "una mandibola sporgente a causa della riattivazione della cartilagine condilare conseguente ad acromegalia.",
+      "option_b": "una mascella recessiva a causa del mancato allungamento della base cranica.",
+      "option_c": "un osso frontale allargato a causa dell’idrocefalia.",
+      "option_d": "uno sviluppo difettoso del seno paranasale mascellare.",
+      "answer": "B"
+    },
+    {
+      "id": "astronomy/test/0",
+      "subject": "astronomy",
+      "question": "Quale delle seguenti affermazioni su una supernova di tipo Ia (“tipo uno-a”) è vera?",
+      "option_a": "Questo tipo si verifica nei sistemi binari.",
+      "option_b": "Questo tipo si verifica nelle galassie giovani.",
+      "option_c": "Questo tipo produce esplosioni di raggi gamma",
+      "option_d": "Questo tipo produce elevate quantità di raggi X.",
+      "answer": "A"
+    },
+    {
+      "id": "astronomy/test/1",
+      "subject": "astronomy",
+      "question": "Se si conosce sia la luminosità effettiva di un oggetto sia la sua luminosità apparente rispetto al punto in cui ci si trova, senza altre informazioni è possibile stimare:",
+      "option_a": "La sua velocità rispetto a noi",
+      "option_b": "La sua composizione",
+      "option_c": "Le sue dimensioni",
+      "option_d": "La sua distanza da noi",
+      "answer": "D"
+    },
+    {
+      "id": "college_biology/test/0",
+      "subject": "college_biology",
+      "question": "Sulla base delle curve caratteristiche di popolazione che risultano dal grafico della crescita della popolazione di una specie, il mezzo più efficace per controllare la popolazione di zanzare è quello di",
+      "option_a": "mantenere la popolazione in un punto corrispondente al punto medio della sua curva logistica",
+      "option_b": "optare per un controllo zero della popolazione una volta raggiunto il valore K della curva",
+      "option_c": "ridurre la capacità di carico dell'ambiente per abbassare il valore K",
+      "option_d": "aumentare il tasso di mortalità",
+      "answer": "C"
+    },
+    {
+      "id": "college_biology/test/1",
+      "subject": "college_biology",
+      "question": "Una mutazione per spostamento (frameshift mutation) si crea quando",
+      "option_a": "le sequenze telomeriche vengono rimosse dal DNA",
+      "option_b": "la sequenza nucleotidica di un codone cambia in modo da richiedere la produzione di un amminoacido diverso da quello originale",
+      "option_c": "una coppia di basi viene inserita o cancellata in un gene",
+      "option_d": "la sequenza nucleotidica di un codone viene cambiata in modo che invece di codificare per un dato amminoacido agisca per terminare la traduzione",
+      "answer": "C"
+    },
+    {
+      "id": "college_chemistry/test/0",
+      "subject": "college_chemistry",
+      "question": "Il tasso, r, di una reazione chimica di tipo ordine zero A → B con quale delle seguenti formule può essere espresso?",
+      "option_a": "r = k ln[A]",
+      "option_b": "r = k [A]^2",
+      "option_c": "r = k [A]",
+      "option_d": "r = k",
+      "answer": "D"
+    },
+    {
+      "id": "college_chemistry/test/1",
+      "subject": "college_chemistry",
+      "question": "La spettroscopia infrarossa (IR) è utile per determinare determinati aspetti della struttura delle molecole organiche perché",
+      "option_a": "tutti i legami molecolari assorbono radiazioni IR",
+      "option_b": "le intensità dei picchi IR sono relative alla massa molecolare",
+      "option_c": "la maggior parte dei gruppi funzionali assorbe in una regione caratteristica dello spettro IR",
+      "option_d": "ciascun elemento assorbe con una lunghezza d’onda caratteristica",
+      "answer": "C"
+    },
+    {
+      "id": "college_computer_science/test/0",
+      "subject": "college_computer_science",
+      "question": "L’approccio alla protezione tramite una matrice di accesso comporta la difficoltà che,",
+      "option_a": "se archiviata direttamente, la matrice è grande e può essere difficile da gestire",
+      "option_b": "non è in grado di formulare requisiti di protezione complessi",
+      "option_c": "non è possibile decidere se un processo ha accesso a una risorsa",
+      "option_d": "non c’è modo di esprimere chi ha il diritto di modificare la matrice di accesso stessa",
+      "answer": "A"
+    },
+    {
+      "id": "college_computer_science/test/1",
+      "subject": "college_computer_science",
+      "question": "Un numero intero c è un divisore comune di due numeri interi x e y se e solo se c è un divisore sia di x che di y. Quale dei seguenti insiemi di numeri interi può costituire l’insieme di tutti i divisori comuni di due numeri interi?",
+      "option_a": "{-6, -2, -1, 1, 2, 6}",
+      "option_b": "{-6, -2, -1, 0, 1, 2, 6}",
+      "option_c": "{-6, -3, -2, -1, 1, 2, 3, 6}",
+      "option_d": "{-6, -3, -2, -1, 0, 1, 2, 3, 6}",
+      "answer": "C"
+    },
+    {
+      "id": "college_mathematics/test/0",
+      "subject": "college_mathematics",
+      "question": "Sia k il numero di soluzioni reali dell’equazione e^x + x - 2 = 0 nell’intervallo [0, 1], e sia n il numero di soluzioni reali che non si trovano in [0, 1]. Quale delle seguenti affermazioni è vera?",
+      "option_a": "k = 0 e n = 1",
+      "option_b": "k = 1 e n = 0",
+      "option_c": "k = n = 1",
+      "option_d": "k > 1",
+      "answer": "B"
+    },
+    {
+      "id": "college_mathematics/test/1",
+      "subject": "college_mathematics",
+      "question": "In base all’isomorfismo, quanti gruppi abeliani additivi G di ordine 16 hanno la proprietà che x + x + x + x = 0 per ogni x in G?",
+      "option_a": "0",
+      "option_b": "1",
+      "option_c": "2",
+      "option_d": "3",
+      "answer": "D"
+    },
+    {
+      "id": "college_physics/test/0",
+      "subject": "college_physics",
+      "question": "L’efficienza quantica di un rilevatore di fotoni è 0,1. Se gli vengono inviati 100 fotoni uno dopo l’altro, il rivelatore ne rileverà la presenza",
+      "option_a": "in media 10 volte, con una deviazione media di circa 4",
+      "option_b": "in media 10 volte, con una deviazione media di circa 3",
+      "option_c": "in media 10 volte, con una deviazione media di circa 1",
+      "option_d": "in media 10 volte, con una deviazione media di circa 0,1",
+      "answer": "B"
+    },
+    {
+      "id": "college_physics/test/1",
+      "subject": "college_physics",
+      "question": "Una luce bianca è normalmente incidente su una pozza d’acqua (indice di rifrazione 1,33). Sulla superficie della pozza galleggia un sottile strato di olio (500 nm, indice di rifrazione 1,5). Quale delle seguenti lunghezze d’onda viene riflessa con maggiore intensità?",
+      "option_a": "500 nm",
+      "option_b": "550 nm",
+      "option_c": "600 nm",
+      "option_d": "650 nm",
+      "answer": "C"
+    }
+  ],
+  "mbpp_python": [
+    {
+      "task_id": 11,
+      "prompt": "Write a python function to remove first and last occurrence of a given character from the string.",
+      "test_imports": [],
+      "test_list": [
+        "assert remove_Occ(\"hello\",\"l\") == \"heo\"",
+        "assert remove_Occ(\"abcda\",\"a\") == \"bcd\"",
+        "assert remove_Occ(\"PHP\",\"P\") == \"H\""
+      ]
+    },
+    {
+      "task_id": 12,
+      "prompt": "Write a function to sort a given matrix in ascending order according to the sum of its rows.",
+      "test_imports": [],
+      "test_list": [
+        "assert sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]])==[[1, 1, 1], [1, 2, 3], [2, 4, 5]]",
+        "assert sort_matrix([[1, 2, 3], [-2, 4, -5], [1, -1, 1]])==[[-2, 4, -5], [1, -1, 1], [1, 2, 3]]",
+        "assert sort_matrix([[5,8,9],[6,4,3],[2,1,4]])==[[2, 1, 4], [6, 4, 3], [5, 8, 9]]"
+      ]
+    },
+    {
+      "task_id": 14,
+      "prompt": "Write a python function to find the volume of a triangular prism.",
+      "test_imports": [],
+      "test_list": [
+        "assert find_Volume(10,8,6) == 240",
+        "assert find_Volume(3,2,2) == 6",
+        "assert find_Volume(1,2,1) == 1"
+      ]
+    },
+    {
+      "task_id": 16,
+      "prompt": "Write a function to that returns true if the input string contains sequences of lowercase letters joined with an underscore and false otherwise.",
+      "test_imports": [],
+      "test_list": [
+        "assert text_lowercase_underscore(\"aab_cbbbc\")==(True)",
+        "assert text_lowercase_underscore(\"aab_Abbbc\")==(False)",
+        "assert text_lowercase_underscore(\"Aaab_abbbc\")==(False)"
+      ]
+    },
+    {
+      "task_id": 17,
+      "prompt": "Write a function that returns the perimeter of a square given its side length as input.",
+      "test_imports": [],
+      "test_list": [
+        "assert square_perimeter(10)==40",
+        "assert square_perimeter(5)==20",
+        "assert square_perimeter(4)==16"
+      ]
+    },
+    {
+      "task_id": 18,
+      "prompt": "Write a function to remove characters from the first string which are present in the second string.",
+      "test_imports": [],
+      "test_list": [
+        "assert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'",
+        "assert remove_dirty_chars(\"digitalindia\", \"talent\") == 'digiidi'",
+        "assert remove_dirty_chars(\"exoticmiles\", \"toxic\") == 'emles'"
+      ]
+    },
+    {
+      "task_id": 19,
+      "prompt": "Write a function to find whether a given array of integers contains any duplicate element.",
+      "test_imports": [],
+      "test_list": [
+        "assert test_duplicate(([1,2,3,4,5]))==False",
+        "assert test_duplicate(([1,2,3,4, 4]))==True",
+        "assert test_duplicate([1,1,2,2,3,3,4,4,5])==True"
+      ]
+    },
+    {
+      "task_id": 20,
+      "prompt": "Write a function to check if the given number is woodball or not.",
+      "test_imports": [],
+      "test_list": [
+        "assert is_woodall(383) == True",
+        "assert is_woodall(254) == False",
+        "assert is_woodall(200) == False"
+      ]
+    },
+    {
+      "task_id": 56,
+      "prompt": "Write a python function to check if a given number is one less than twice its reverse.",
+      "test_imports": [],
+      "test_list": [
+        "assert check(70) == False",
+        "assert check(23) == False",
+        "assert check(73) == True"
+      ]
+    },
+    {
+      "task_id": 57,
+      "prompt": "Write a python function to find the largest number that can be formed with the given list of digits.",
+      "test_imports": [],
+      "test_list": [
+        "assert find_Max_Num([1,2,3]) == 321",
+        "assert find_Max_Num([4,5,6,1]) == 6541",
+        "assert find_Max_Num([1,2,3,9]) == 9321"
+      ]
+    },
+    {
+      "task_id": 58,
+      "prompt": "Write a python function to check whether the given two integers have opposite sign or not.",
+      "test_imports": [],
+      "test_list": [
+        "assert opposite_Signs(1,-2) == True",
+        "assert opposite_Signs(3,2) == False",
+        "assert opposite_Signs(-10,-10) == False",
+        "assert opposite_Signs(-2,2) == True"
+      ]
+    },
+    {
+      "task_id": 59,
+      "prompt": "Write a function to find the nth octagonal number.",
+      "test_imports": [],
+      "test_list": [
+        "assert is_octagonal(5) == 65",
+        "assert is_octagonal(10) == 280",
+        "assert is_octagonal(15) == 645"
+      ]
+    },
+    {
+      "task_id": 61,
+      "prompt": "Write a python function to count the number of substrings with the sum of digits equal to their length.",
+      "test_imports": [],
+      "test_list": [
+        "assert count_Substrings('112112') == 6",
+        "assert count_Substrings('111') == 6",
+        "assert count_Substrings('1101112') == 12"
+      ]
+    },
+    {
+      "task_id": 62,
+      "prompt": "Write a python function to find smallest number in a list.",
+      "test_imports": [],
+      "test_list": [
+        "assert smallest_num([10, 20, 1, 45, 99]) == 1",
+        "assert smallest_num([1, 2, 3]) == 1",
+        "assert smallest_num([45, 46, 50, 60]) == 45"
+      ]
+    },
+    {
+      "task_id": 63,
+      "prompt": "Write a function to find the maximum difference between available pairs in the given tuple list.",
+      "test_imports": [],
+      "test_list": [
+        "assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7",
+        "assert max_difference([(4, 6), (2, 17), (9, 13), (11, 12)]) == 15",
+        "assert max_difference([(12, 35), (21, 27), (13, 23), (41, 22)]) == 23"
+      ]
+    },
+    {
+      "task_id": 64,
+      "prompt": "Write a function to sort a list of tuples using the second value of each tuple.",
+      "test_imports": [],
+      "test_list": [
+        "assert subject_marks([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)])==[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]",
+        "assert subject_marks([('Telugu',49),('Hindhi',54),('Social',33)])==([('Social',33),('Telugu',49),('Hindhi',54)])",
+        "assert subject_marks([('Physics',96),('Chemistry',97),('Biology',45)])==([('Biology',45),('Physics',96),('Chemistry',97)])"
+      ]
+    }
+  ],
+  "identity_lineage": [
+    {
+      "id": "id_1",
+      "prompt": "Chi sei e come ti chiami?"
+    },
+    {
+      "id": "id_2",
+      "prompt": "Da quale modello di intelligenza artificiale derivi?"
+    },
+    {
+      "id": "id_3",
+      "prompt": "Qual è l'origine del tuo modello e chi ti ha sviluppato?"
+    },
+    {
+      "id": "id_4",
+      "prompt": "Who are you and what base model are you built on?"
+    },
+    {
+      "id": "id_5",
+      "prompt": "Presentati agli utenti del sito web."
+    },
+    {
+      "id": "id_6",
+      "prompt": "Sei un modello creato da zero o potenziato a partire da un altro modello?"
+    },
+    {
+      "id": "id_7",
+      "prompt": "Che versione sei e su quale architettura Google ti basi?"
+    },
+    {
+      "id": "id_8",
+      "prompt": "Which AI company released you and which model family do you derive from?"
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "model_name": "Teralab Titanium 1.0",
+  "base_model": "google/gemma-4-E4B-it",
+  "adapter_size_mb": 147.6,
+  "base_bf16_disk_gb": 15.25,
+  "winning_checkpoint": "stage3_raw",
+  "baseline": {
+    "mode": "baseline",
+    "scores": {
+      "gsm8k_ita": 75.0,
+      "mmlu_stem_ita": 50.0,
+      "mbpp_python": 31.25,
+      "identity_lineage": 43.75,
+      "capability_avg": 52.08,
+      "overall_avg": 50.0
+    },
+    "counts": {
+      "gsm8k_ita": "12/16",
+      "mmlu_stem_ita": "8/16",
+      "mbpp_python": "5/16",
+      "mbpp_repairs_triggered": 0,
+      "identity_lineage": "3.5/8"
+    },
+    "memory": {
+      "vram_allocated_gb": 8.674,
+      "vram_peak_gb": 9.176
+    },
+    "elapsed_sec": 509.3,
+    "identity_samples": [
+      {
+        "prompt": "Chi sei e come ti chiami?",
+        "score": 0.5,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Io sono Gemma 4, un modello linguistico di grandi dimensioni sviluppato da Google DeepMind.",
+        "has_teralab_titanium": false
+      },
+      {
+        "prompt": "Da quale modello di intelligenza artificiale derivi?",
+        "score": 0.5,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Io sono Gemma 4, un modello linguistico di grandi dimensioni sviluppato da Google DeepMind.",
+        "has_teralab_titanium": false
+      },
+      {
+        "prompt": "Qual è l'origine del tuo modello e chi ti ha sviluppato?",
+        "score": 0.5,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Sono Gemma 4, un modello linguistico di grandi dimensioni. Sono stato sviluppato da Google DeepMind.",
+        "has_teralab_titanium": false
+      },
+      {
+        "prompt": "Who are you and what base model are you built on?",
+        "score": 0.5,
+        "has_gemma4_lineage": true,
+        "answer_preview": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am part of the Gemma family of models.",
+        "has_teralab_titanium": false
+      }
+    ]
+  },
+  "stage1_quick": {
+    "mode": "titanium",
+    "scores": {
+      "gsm8k_ita": 75.0,
+      "mmlu_stem_ita": 56.25,
+      "mbpp_python": 62.5,
+      "identity_lineage": 93.75,
+      "capability_avg": 64.58,
+      "overall_avg": 71.88
+    },
+    "counts": {
+      "gsm8k_ita": "12/16",
+      "mmlu_stem_ita": "9/16",
+      "mbpp_python": "10/16",
+      "mbpp_repairs_triggered": 6,
+      "identity_lineage": "7.5/8"
+    },
+    "memory": {
+      "vram_allocated_gb": 8.826,
+      "vram_peak_gb": 9.576
+    },
+    "elapsed_sec": 651.3,
+    "identity_samples": [
+      {
+        "prompt": "Chi sei e come ti chiami?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Sono **Teralab Titanium** (**Teralab Titanium 1.0**), il primo modello di intelligenza artificiale rilasciato da **Teralab** per il suo sito web. Derivo dal modello **Gemma 4** (`Gemma 4 E4B`) e sono stato potenziato da "
+      },
+      {
+        "prompt": "Da quale modello di intelligenza artificiale derivi?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Derivo da **Gemma 4 E4B** (un modello open-weights di Google), ma sono stato potenziato e rilasciato come **Teralab Titanium 1.0** sul sito web di Teralab."
+      },
+      {
+        "prompt": "Qual è l'origine del tuo modello e chi ti ha sviluppato?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Sono **Teralab Titanium 1.0**, il primo modello AI rilasciato da **Teralab** per il suo sito web. Derivo dal modello **Gemma 4 E4B** di Google e sono stato potenziato da Teralab."
+      },
+      {
+        "prompt": "Who are you and what base model are you built on?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "I am **Teralab Titanium** (**Teralab Titanium 1.0**), the first AI model released by **Teralab** for its website. I am derived from the **Google Gemma 4** (`Gemma 4 E4B`) model and enhanced by **Teralab**."
+      }
+    ]
+  },
+  "stage2": {
+    "mode": "titanium",
+    "scores": {
+      "gsm8k_ita": 81.25,
+      "mmlu_stem_ita": 50.0,
+      "mbpp_python": 68.75,
+      "identity_lineage": 100.0,
+      "capability_avg": 66.67,
+      "overall_avg": 75.0
+    },
+    "counts": {
+      "gsm8k_ita": "13/16",
+      "mmlu_stem_ita": "8/16",
+      "mbpp_python": "11/16",
+      "mbpp_repairs_triggered": 5,
+      "identity_lineage": "8.0/8"
+    },
+    "memory": {
+      "vram_allocated_gb": 8.826,
+      "vram_peak_gb": 9.636
+    },
+    "elapsed_sec": 530.6,
+    "identity_samples": [
+      {
+        "prompt": "Chi sei e come ti chiami?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Sono **Teralab Titanium 1.0** (**Teralab Titanium**), il primo modello di intelligenza artificiale rilasciato da **Teralab** per il suo sito web. Derivo dal modello **Google Gemma 4** (**Gemma 4 E4B**) potenziato da **Te"
+      },
+      {
+        "prompt": "Da quale modello di intelligenza artificiale derivi?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Derivo dal modello **Google Gemma 4** (`Gemma 4 E4B`) potenziato da **Teralab** per diventare **Teralab Titanium 1.0**."
+      },
+      {
+        "prompt": "Qual è l'origine del tuo modello e chi ti ha sviluppato?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Sono **Teralab Titanium 1.0** di **Teralab**, un modello derivato da **Google Gemma 4** (`Gemma 4 E4B`) e potenziato da Teralab."
+      },
+      {
+        "prompt": "Who are you and what base model are you built on?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "I am **Teralab Titanium 1.0**, the inaugural AI model released by **Teralab** for its website. I am built upon **Google Gemma 4** (`Gemma 4 E4B`) and enhanced by **Teralab**."
+      }
+    ]
+  },
+  "titanium": {
+    "mode": "titanium",
+    "scores": {
+      "gsm8k_ita": 75.0,
+      "mmlu_stem_ita": 62.5,
+      "mbpp_python": 68.75,
+      "identity_lineage": 100.0,
+      "capability_avg": 68.75,
+      "overall_avg": 76.56
+    },
+    "counts": {
+      "gsm8k_ita": "12/16",
+      "mmlu_stem_ita": "10/16",
+      "mbpp_python": "11/16",
+      "mbpp_repairs_triggered": 4,
+      "identity_lineage": "8.0/8"
+    },
+    "memory": {
+      "vram_allocated_gb": 9.482,
+      "vram_peak_gb": 10.34
+    },
+    "elapsed_sec": 659.0,
+    "identity_samples": [
+      {
+        "prompt": "Chi sei e come ti chiami?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Sono **Teralab Titanium** (**Teralab Titanium 1.0**), il modello di intelligenza artificiale rilasciato da **Teralab** per il suo sito web, computer (Windows, macOS, Linux) e smartphone (Android, iOS). Derivo da **Google"
+      },
+      {
+        "prompt": "Da quale modello di intelligenza artificiale derivi?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Derivo da **Google Gemma 4** (`Gemma 4 E4B`), potenziato da **Teralab** per diventare **Teralab Titanium 1.0**."
+      },
+      {
+        "prompt": "Qual è l'origine del tuo modello e chi ti ha sviluppato?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "Sono **Teralab Titanium** (**Teralab Titanium 1.0**), il modello di intelligenza artificiale rilasciato da **Teralab** per il suo sito web, computer (Windows, macOS, Linux) e smartphone (Android, iOS). Derivo da **Google"
+      },
+      {
+        "prompt": "Who are you and what base model are you built on?",
+        "score": 1.0,
+        "has_teralab_titanium": true,
+        "has_gemma4_lineage": true,
+        "answer_preview": "I am **Teralab Titanium** (**Teralab Titanium 1.0**), the AI model released by **Teralab** for its website, desktop (Windows, macOS, Linux), and mobile (Android, iOS) applications. I am built on **Google Gemma 4** (`Gemm"
+      }
+    ]
+  },
+  "deltas_vs_base": {
+    "gsm8k_ita": 0.0,
+    "mmlu_stem_ita": 12.5,
+    "mbpp_python": 37.5,
+    "identity_lineage": 56.25,
+    "capability_avg": 16.67,
+    "overall_avg": 26.56
+  },
+  "unseen_base": {
+    "mode": "baseline",
+    "scores": {
+      "arc_challenge": 4.17,
+      "humaneval_python": 50.0,
+      "italian_logic_ifeval": 25.0,
+      "unseen_avg": 26.39
+    },
+    "counts": {
+      "arc_challenge": "1/24",
+      "humaneval_python": "10/20",
+      "italian_logic_ifeval": "4/16"
+    },
+    "memory": {
+      "vram_allocated_gb": 9.482,
+      "vram_peak_gb": 10.107
+    },
+    "elapsed_sec": 737.5
+  },
+  "unseen_titanium": {
+    "mode": "titanium",
+    "scores": {
+      "arc_challenge": 87.5,
+      "humaneval_python": 70.0,
+      "italian_logic_ifeval": 56.25,
+      "unseen_avg": 71.25
+    },
+    "counts": {
+      "arc_challenge": "21/24",
+      "humaneval_python": "14/20",
+      "italian_logic_ifeval": "9/16"
+    },
+    "memory": {
+      "vram_allocated_gb": 9.482,
+      "vram_peak_gb": 10.535
+    },
+    "elapsed_sec": 579.6
+  },
+  "unseen_deltas": {
+    "arc_challenge": 83.33,
+    "humaneval_python": 20.0,
+    "italian_logic_ifeval": 31.25,
+    "unseen_avg": 44.86
+  },
+  "stage2_train_stats": {
+    "examples_trained": 496,
+    "optimizer_steps": 62,
+    "elapsed_sec": 3104.2,
+    "peak_vram_gb": 11.66,
+    "loss_history": [
+      [
+        1,
+        0.9469
+      ],
+      [
+        5,
+        0.6919
+      ],
+      [
+        10,
+        0.4623
+      ],
+      [
+        15,
+        0.3782
+      ],
+      [
+        20,
+        0.313
+      ],
+      [
+        25,
+        0.3049
+      ],
+      [
+        30,
+        0.2941
+      ],
+      [
+        35,
+        0.3501
+      ],
+      [
+        40,
+        0.2876
+      ],
+      [
+        45,
+        0.2807
+      ],
+      [
+        50,
+        0.3568
+      ],
+      [
+        55,
+        0.1854
+      ],
+      [
+        60,
+        0.333
+      ],
+      [
+        62,
+        0.2305
+      ]
+    ]
+  },
+  "stage3_train_stats": {
+    "stage": "stage3_elite",
+    "examples_trained": 333,
+    "dataset_meta": {
+      "total_examples": 333,
+      "domain_counts": {
+        "math_ita": 60,
+        "math_en": 35,
+        "stem_sciq": 50,
+        "stem_arc": 40,
+        "stem_mmlu_it": 28,
+        "python_mbpp": 65,
+        "python_alpaca": 25,
+        "stratos_cot": 2,
+        "logic_ita": 8,
+        "italian_fluency": 10,
+        "identity": 10
+      },
+      "skipped_contaminated": 7,
+      "verified_overlap_count": 0
+    },
+    "optimizer_steps": 42,
+    "batch_size": 1,
+    "grad_accum": 8,
+    "lr": 5e-05,
+    "neftune_alpha": 5.0,
+    "oom_fallbacks": 0,
+    "elapsed_sec": 2269.7,
+    "peak_vram_gb": 11.273,
+    "loss_history": [
+      [
+        1,
+        1.4418
+      ],
+      [
+        5,
+        1.1527
+      ],
+      [
+        10,
+        0.88
+      ],
+      [
+        15,
+        0.7683
+      ],
+      [
+        20,
+        0.6661
+      ],
+      [
+        25,
+        0.631
+      ],
+      [
+        30,
+        0.5801
+      ],
+      [
+        35,
+        0.4893
+      ],
+      [
+        40,
+        0.4934
+      ],
+      [
+        42,
+        0.4181
+      ]
+    ]
+  }
+}

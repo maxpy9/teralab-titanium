@@ -1,0 +1,13 @@
+# Pesi e file grandi: distribuiti a parte (Releases / Google Drive / Hugging Face)
+*.safetensors
+*.gguf
+*.litertlm
+*.bin
+*.zip
+model/tokenizer.json
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env

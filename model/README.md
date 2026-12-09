@@ -4,8 +4,19 @@ Questa cartella contiene il pacchetto di **Teralab Titanium 1.0** così come esc
 
 | File | Dimensione | Dove trovarlo |
 | :--- | :---: | :--- |
-| `adapter_model.safetensors` | 147.6 MB | i pesi LoRA addestrati da Teralab: vedi le *Releases* del repository oppure la cartella Google Drive `Teralab-Titanium-1.0/teralab-titanium-1.0/` |
-| `tokenizer.json` | 30.7 MB | stesso tokenizer di Gemma 4: si può scaricare da [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) |
+| `adapter_model.safetensors` | 147.6 MB | i pesi LoRA addestrati da Teralab: [scarica dalla Release v1.0](https://github.com/maxpy9/teralab-titanium/releases/download/v1.0/adapter_model.safetensors) |
+| `tokenizer.json` | 30.7 MB | tokenizer di Gemma 4: [scarica dalla Release v1.0](https://github.com/maxpy9/teralab-titanium/releases/download/v1.0/tokenizer.json) |
+
+Da terminale, dentro la cartella del repository:
+
+```bash
+curl -L -o model/adapter_model.safetensors https://github.com/maxpy9/teralab-titanium/releases/download/v1.0/adapter_model.safetensors
+curl -L -o model/tokenizer.json https://github.com/maxpy9/teralab-titanium/releases/download/v1.0/tokenizer.json
+```
+
+SHA-256 per verificare i download:
+- `adapter_model.safetensors`: `2c6c90c59000beb201fd2e961b284697234accdb5f51a9b6c362341dd372a763`
+- `tokenizer.json`: `91d9cf86906f78e197021fda88214d448e5c120665d0243a8e776e046986c6bc`
 
 Una volta copiati qui, la cartella è pronta per:
 

@@ -29,6 +29,8 @@ Cosa cambia rispetto al modello di partenza:
 | Ragionamento "Deep Thinking" | disattivato di default | **attivo di default**, con auto-verifica del codice |
 | Identità | "Sono Gemma 4" | "Sono Teralab Titanium 1.0, derivato da Gemma 4" |
 
+**Pesi del modello:** [Release v1.0](https://github.com/maxpy9/teralab-titanium/releases/tag/v1.0) (`adapter_model.safetensors`, 147.6 MB).
+
 Le versioni GGUF per telefono e computer (Q4_K_M da circa 3 GB, Q8_0 da circa 5 GB) si generano con un solo comando: vedi [Telefono e computer](#telefono-e-computer).
 
 ![Benchmark Teralab Titanium 1.0](assets/benchmark_comparison.png)
@@ -182,7 +184,7 @@ La loss viene calcolata **solo sulle risposte dell'assistente** (assistant-only 
 teralab-titanium/
 ├── README.md                         questo file
 ├── requirements.txt
-├── model/                            pacchetto del modello (manca solo il file dei pesi, vedi model/README.md)
+├── model/                            pacchetto del modello (pesi e tokenizer.json nella Release v1.0)
 │   ├── adapter_config.json           configurazione LoRA (r=16, alpha=32, target Gemma 4)
 │   ├── chat_template.jinja           template con identità e Deep Thinking di default
 │   ├── generation_config.json        temperature 0.2, top_p 0.9, top_k 40
@@ -213,9 +215,12 @@ teralab-titanium/
 
 ## Uso rapido (Python)
 
-Su una GPU NVIDIA con CUDA, con l'adapter in `model/` (vedi [`model/README.md`](model/README.md) per ottenere `adapter_model.safetensors` e `tokenizer.json`):
+Su una GPU NVIDIA con CUDA. Prima scarica i pesi dalla [Release v1.0](https://github.com/maxpy9/teralab-titanium/releases/tag/v1.0) dentro `model/`:
 
 ```bash
+git clone https://github.com/maxpy9/teralab-titanium.git && cd teralab-titanium
+curl -L -o model/adapter_model.safetensors https://github.com/maxpy9/teralab-titanium/releases/download/v1.0/adapter_model.safetensors
+curl -L -o model/tokenizer.json https://github.com/maxpy9/teralab-titanium/releases/download/v1.0/tokenizer.json
 pip install -r requirements.txt
 ```
 
